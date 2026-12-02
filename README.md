@@ -141,11 +141,4 @@ Without an API key, the app runs fully offline using approved static templates. 
 
 ## Team
 
-Built by a team of four for the HCLTech Future Ready AI Engineer Hackathon:
-
-| Member | Ownership |
-|---|---|
-| **Pratyush Kumar Mishra** ([GitHub](https://github.com/Pratyush-Mishraa)) | TEAM_MEMBER_ROLE |
-| TEAMMATE_2 | TEAMMATE_2_ROLE |
-| TEAMMATE_3 | TEAMMATE_3_ROLE |
-| TEAMMATE_4 | TEAMMATE_4_ROLE |
+Built by a team of four for the HCLTech Future Ready AI Engineer Hackathon, including **Pratyush Kumar Mishra** ([GitHub](https://github.com/Pratyush-Mishraa)). Module ownership is described in [TEAM_ASSIGNMENT.md](TEAM_ASSIGNMENT.md).
